@@ -1,0 +1,9 @@
+parameter,value
+amount of files,1
+amount of events,4
+amount of skipped,3
+events by level,DEBUG: 0,INFO: 0,WARNING: 0,ERROR: 0,CRITICAL: 4
+events by source,Aybolit: 4
+top harmful sources,Aybolit
+first timestamp,2025-02-12T10:58:42+00:00
+last timestamp,2025-02-19T10:58:42+00:00

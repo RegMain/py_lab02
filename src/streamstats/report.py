@@ -50,22 +50,12 @@ class Report:
             self.last_timestamp = overall_result.last_timestamp
 
     def __eq__(self, result):
-        if self.amount_of_files != result.amount_of_files:
-            return False
-        if self.amount_of_events != result.amount_of_events:
-            return False
-        if self.amount_of_skipped != result.amount_of_skipped:
-            return False
-        if self.events_by_level_counter != result.events_by_level_counter:
-            return False
-        if self.events_by_source_counter != result.events_by_source_counter:
-            return False
-        if self.top_harmful_sources != result.top_harmful_sources:
-            return False
-        if self.first_timestamp != result.first_timestamp:
-            return False
-        if self.last_timestamp != result.last_timestamp:
-            return False
+        for attr in vars(self):
+            try:
+                if getattr(self, attr) != getattr(result, attr):
+                    return False
+            except AttributeError:
+                return False
         return True
 
     def is_empty(self):

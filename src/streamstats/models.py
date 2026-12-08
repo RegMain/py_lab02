@@ -27,14 +27,12 @@ class Event:
         self.message = message
 
     def __eq__(self, event):
-        if self.timestamp != event.timestamp:
-            return False
-        if self.level != event.level:
-            return False
-        if self.source != event.source:
-            return False
-        if self.message != event.message:
-            return False
+        for attr in vars(self):
+            try:
+                if getattr(self, attr) != getattr(event, attr):
+                    return False
+            except AttributeError:
+                return False
         return True
 
 class AnalysisResult:
@@ -78,18 +76,12 @@ class AnalysisResult:
             self.last_timestamp = last_timestamp
 
     def __eq__(self, result):
-        if self.amount_of_events != result.amount_of_events:
-            return False
-        if self.events_by_level_counter != result.events_by_level_counter:
-            return False
-        if self.events_by_source_counter != result.events_by_source_counter:
-            return False
-        if self.harmful_events_by_source_counter != result.harmful_events_by_source_counter:
-            return False
-        if self.first_timestamp != result.first_timestamp:
-            return False
-        if self.last_timestamp != result.last_timestamp:
-            return False
+        for attr in vars(self):
+            try:
+                if getattr(self, attr) != getattr(result, attr):
+                    return False
+            except AttributeError:
+                return False
         return True
 
     def add(self, result):
@@ -110,4 +102,3 @@ class AnalysisResult:
             else:
                 self.events_by_source_counter[source] = result_value
                 self.harmful_events_by_source_counter[source] = result.harmful_events_by_source_counter[source]
-
