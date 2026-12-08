@@ -1,8 +1,0 @@
-{"timestamp": "2025-02-16 10:58:44", "level": "WANING", "source": "Unknown", "message": "broooooo"}
-{"timestamp": "2025-02-16 10:58:42", "level": "CRITICAL", "source": "Aybolit", "message": "stop"}
-{"timestamp": "2025-02-17 10:58:42", "level": "CRITICAL", "source": "Aybolit", "message": "stop"}
-
-{"timestamp": "2025-02-19 10:58:42", "level": "CRITICAL", "source": "Aybolit", "message": "stop"}
-{"timestamp": "2025-02-12 10:58:42", "level": "CRITICAL", "source": "Aybolit", "message": ""}
-{"timestamp": "2025-02-11 10:58:42", "level": "CRITICAL", "source": "", "message": "stop"}
-{"timestamp": "2025-0", "level": "CRITICAL", "source": "Ayblot", "message": "stop"}
